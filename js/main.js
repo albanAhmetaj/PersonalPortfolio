@@ -10,27 +10,16 @@
   const desktopNav = window.matchMedia('(min-width: 60rem)');
 
   /* ------------------------------------------------------------------------
-     Header: solid background once scrolled, hides while scrolling down
+     Header: always visible, solid background once scrolled
      ------------------------------------------------------------------------ */
   function initHeader() {
     const header = $('[data-header]');
     if (!header) return;
 
-    let lastY = window.scrollY;
     let ticking = false;
 
     const update = () => {
-      const y = window.scrollY;
-      const menuOpen = document.documentElement.classList.contains('menu-open');
-      const scrollingDown = y > lastY;
-
-      header.classList.toggle('is-scrolled', y > 24);
-      header.classList.toggle(
-        'is-hidden',
-        !menuOpen && scrollingDown && y > window.innerHeight * 0.6 && !header.contains(document.activeElement)
-      );
-
-      lastY = y;
+      header.classList.toggle('is-scrolled', window.scrollY > 24);
       ticking = false;
     };
 
@@ -41,7 +30,6 @@
       }
     }, { passive: true });
 
-    header.addEventListener('focusin', () => header.classList.remove('is-hidden'));
     update();
   }
 
