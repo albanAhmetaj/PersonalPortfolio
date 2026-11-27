@@ -8,7 +8,7 @@
        SEO — replace ALBAN AHMETAJ and https://your-portfolio.pages.dev
        ============================================================ -->
   <title>ALBAN AHMETAJ — Full-Stack Developer · Angular &amp; .NET</title>
-  <meta name="description" content="ALBAN AHMETAJ is a Full-Stack Developer specializing in Angular and .NET, building modern, scalable and user-friendly web applications from frontend to backend.">
+  <meta name="description" content="ALBAN AHMETAJ is a Full-Stack Developer based in Kosovo with 5+ years of experience building business web applications with Angular, .NET and SQL Server.">
   <meta name="author" content="ALBAN AHMETAJ">
   <link rel="canonical" href="https://your-portfolio.pages.dev/">
   <meta name="robots" content="index, follow">
@@ -56,6 +56,8 @@
     "jobTitle": "Full-Stack Developer",
     "url": "https://your-portfolio.pages.dev/",
     "sameAs": ["https://www.linkedin.com/in/alban-ahmetaj", "https://www.github.com/albanAhmetaj"],
+    "address": { "@type": "PostalAddress", "addressCountry": "XK" },
+    "knowsLanguage": ["sq", "en", "de"],
     "knowsAbout": ["Angular", "TypeScript", "C#", ".NET", "ASP.NET Core", "SQL Server", "Entity Framework Core", "REST APIs"]
   }
   </script>
@@ -69,6 +71,7 @@
        To add one, copy the inner <path> elements of a 24×24 SVG into a new <symbol>.
        ============================================================ -->
   <svg xmlns="http://www.w3.org/2000/svg" class="icon-sprite" hidden aria-hidden="true">
+    <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3" /><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><path d="m7 10 5 5 5-5" /></symbol>
   <symbol id="i-arrow-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14" /><path d="m19 12-7 7-7-7" /></symbol>
     <symbol id="i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></symbol>
     <symbol id="i-arrow-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 7-7 7 7" /><path d="M12 19V5" /></symbol>
@@ -188,12 +191,12 @@
 
         <div class="hero__body">
           <p class="hero__intro" data-intro>
-            I'm a Full-Stack Developer specializing in Angular and .NET, passionate about building modern,
-            scalable, and user-friendly web applications.
+            I'm a Full-Stack Developer based in Kosovo. I build business web applications with Angular on the
+            frontend and .NET and SQL Server behind it.
           </p>
           <p class="hero__support" data-intro>
-            I work across the entire development lifecycle, from designing intuitive frontend experiences
-            to developing robust backend systems and database-driven applications.
+            I take features from the database to the screen. A background in graphic and UI/UX design means
+            the interface gets the same care as the code behind it.
           </p>
         </div>
 
@@ -202,11 +205,30 @@
             Let's connect
             <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
           </a>
+          <a class="btn btn--ghost" href="assets/cv/Alban_Ahmetaj_CV.pdf" download>
+            Download CV
+            <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
+          </a>
           <a class="btn btn--ghost" href="#projects">
             Explore my work
             <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"></use></svg>
           </a>
         </div>
+
+        <dl class="hero__stats" data-intro>
+          <div class="stat">
+            <dt class="stat__label">Years of professional experience</dt>
+            <dd class="stat__value">5+</dd>
+          </div>
+          <div class="stat">
+            <dt class="stat__label">Enterprise systems: payroll, HR &amp; case management</dt>
+            <dd class="stat__value">4+</dd>
+          </div>
+          <div class="stat">
+            <dt class="stat__label">Angular, .NET &amp; SQL Server</dt>
+            <dd class="stat__value">Full-stack</dd>
+          </div>
+        </dl>
       </div>
 
       <div class="container hero__footer" data-intro>
@@ -251,9 +273,9 @@
           <p class="label"><span class="label__index">01</span> · Expertise</p>
           <h2 class="section-title" id="expertise-title">Full-stack development, end to end.</h2>
           <p class="section-intro">
-            I build web applications that combine intuitive frontend experiences with reliable backend
-            architecture. My focus is on clean code, maintainable systems, and practical solutions to real
-            business problems.
+            I work on every layer of an application: the Angular interface, the .NET API behind it and the
+            SQL Server database underneath. Most of that work has been business software for payroll, HR and
+            case management.
           </p>
         </header>
 
@@ -266,20 +288,11 @@
                 Frontend Development
               </h3>
               <p class="expertise__desc">
-                Building responsive, component-based web applications with Angular. Experienced in modern Angular
-                architecture, standalone components, reactive programming, signals, reusable components, and
-                creating intuitive user interfaces.
+                Angular applications built with standalone components, signals and reactive programming, on top
+                of reusable components that keep new screens consistent. In business software that means a lot
+                of forms, tables and filters, and I make sure they stay quick and easy to use.
               </p>
             </div>
-            <ul class="stack-list" aria-label="Frontend technologies">
-              <li>Angular</li>
-              <li>TypeScript</li>
-              <li>JavaScript</li>
-              <li>HTML5 / CSS3</li>
-              <li>Angular Material</li>
-              <li>PrimeNG</li>
-              <li>Tailwind CSS</li>
-            </ul>
           </li>
 
           <li class="expertise" data-reveal>
@@ -290,18 +303,11 @@
                 Backend Development
               </h3>
               <p class="expertise__desc">
-                Developing backend systems, REST APIs, business logic, and database-driven applications using the
-                .NET ecosystem. Focused on maintainable architecture, efficient data access, and reliable
-                application functionality.
+                REST APIs and business logic in C# and ASP.NET Core, with Entity Framework Core for data access.
+                Payroll and HR rules are full of edge cases, so much of the work is getting that logic right and
+                keeping it readable for the next person who changes it.
               </p>
             </div>
-            <ul class="stack-list" aria-label="Backend technologies">
-              <li>C#</li>
-              <li>.NET / ASP.NET Core</li>
-              <li>Entity Framework Core</li>
-              <li>RESTful APIs</li>
-              <li>SQL Server</li>
-            </ul>
           </li>
 
           <li class="expertise" data-reveal>
@@ -312,18 +318,10 @@
                 Database &amp; Application Architecture
               </h3>
               <p class="expertise__desc">
-                Working with relational databases, data modelling, complex queries, stored procedures, reporting
-                solutions, and integrating frontend applications with backend services.
+                SQL Server databases designed around the business: table design and relationships, queries in
+                LINQ and plain SQL, stored procedures, and SSRS reports for the people who need the numbers.
               </p>
             </div>
-            <ul class="stack-list" aria-label="Database and architecture technologies">
-              <li>Microsoft SQL Server</li>
-              <li>Entity Framework Core</li>
-              <li>LINQ</li>
-              <li>Stored Procedures</li>
-              <li>SSRS</li>
-              <li>Relational Database Design</li>
-            </ul>
           </li>
         </ol>
       </div>
@@ -513,7 +511,7 @@
       <div class="container about">
         <figure class="portrait" data-reveal>
           <img class="portrait__image" src="assets/images/profile.webp"
-               alt="Portrait of Me, smiling, wearing a dark polo shirt"
+               alt="Portrait of Alban Ahmetaj, smiling, wearing a dark polo shirt"
                width="669" height="836" loading="lazy" decoding="async">
           <figcaption class="portrait__caption">
             <span>ALBAN AHMETAJ</span>
@@ -529,40 +527,30 @@
 
           <div class="about__text" data-reveal>
             <p class="about__lead">
-              I'm a Full-Stack Developer with <strong>5+ years</strong> of experience building scalable, 
-              business-oriented web applications using Angular and .NET.
+              I'm a Full-Stack Developer from Kosovo with <strong>5+ years</strong> of experience building
+              business web applications with Angular and .NET.
             </p>
             <p>
-              Throughout my career, I've contributed to enterprise solutions across payroll management, 
-              human resources, and business process automation, developing applications that 
-              solve complex business challenges.
+              Most of that time has gone into payroll, human resources and case management systems. In that
+              kind of software a wrong number or a confusing screen causes real problems for the people using
+              it, so I care most about getting the details right.
             </p>
             <p>
-              I specialize in building intuitive frontend experiences, robust backend systems, 
-              and efficient database-driven solutions, bringing together functionality, 
-              performance, and maintainability.
-            </p>
-            <p>
-              Passionate about modern technologies and clean architecture, I continuously strive to build software 
-              that is reliable, scalable, and thoughtfully engineered.
+              I also have a background in graphic and UI/UX design. It shapes how I build interfaces: clear
+              hierarchy, consistent spacing, and the small details that make software easier to use.
             </p>
           </div>
 
-          <ul class="highlights" data-reveal>
-            <li>Full-stack development with Angular and .NET.</li>
-            <li>Experience with enterprise and business management applications.</li>
-            <li>Strong focus on clean, maintainable code.</li>
-            <li>Frontend and backend development experience.</li>
-            <li>Continuous learning and interest in modern web technologies.</li>
-          </ul>
-
-          <aside class="about__note" data-reveal>
-            <svg class="icon" aria-hidden="true"><use href="#i-pen-tool"></use></svg>
-            <p>
-              <strong>Beyond code.</strong> A background in graphic and UI/UX design shapes how I approach
-              interfaces — hierarchy, spacing, and the small details that make software feel considered.
-            </p>
-          </aside>
+          <dl class="facts" data-reveal>
+            <div class="facts__row">
+              <dt>Based in</dt>
+              <dd>Kosovo</dd>
+            </div>
+            <div class="facts__row">
+              <dt>Languages</dt>
+              <dd>Albanian (native), English (professional), German (basic, A2)</dd>
+            </div>
+          </dl>
         </div>
       </div>
     </section>

@@ -42,6 +42,23 @@
     display: block;
   }
 
+  .hero__stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-auto-flow: row;
+    align-items: start;
+    gap: var(--space-xl);
+  }
+
+  .stat {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+  }
+
+  .stat__value {
+    order: -1;
+  }
+
   .toolkit {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -90,10 +107,6 @@
 
   .expertise__index {
     padding-top: 0.55em;
-  }
-
-  .stack-list {
-    grid-column: 2;
   }
 
   .project__inner {
@@ -184,14 +197,7 @@
   }
 
   .expertise__main {
-    grid-column: 2 / span 6;
-  }
-
-  .stack-list {
-    grid-column: 9 / -1;
-    flex-direction: column;
-    gap: var(--space-xs);
-    padding-top: 0.6em;
+    grid-column: 2 / span 8;
   }
 
   .expertise__title {

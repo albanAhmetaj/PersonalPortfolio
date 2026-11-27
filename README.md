@@ -102,7 +102,9 @@ Each project is one `<li class="project">` in the **SELECTED WORK** block.
 ### 4.5 Technologies
 
 - **Marquee:** add or remove `<li>` items in the **TECHNOLOGY MARQUEE** block. The loop is duplicated automatically, and its speed adjusts to the length of the list.
-- **Expertise:** edit the `<ul class="stack-list">` under each area.
+- **Expertise:** edit the `<p class="expertise__desc">` under each area. Tools are listed only in the Toolkit section, to avoid repeating them.
+- **Hero stats:** edit the `<dl class="hero__stats">` block in the hero. Each stat is a `<div class="stat">` with a `<dt>` label and a `<dd>` value.
+- **CV download:** the hero's **Download CV** button points to `assets/cv/Alban-Ahmetaj-CV.pdf`. Save your PDF there, or change the `href` to match your file name.
 - **Toolkit:** each line is
   `<li class="tool"><svg class="tool__icon" aria-hidden="true"><use href="#ICON-ID"></use></svg>Name</li>`.
   The count shown next to each category heading updates automatically.
