@@ -76,8 +76,8 @@ All colours derive from three variables at the top of `css/style.css`:
 
 The form is honest by default. With no form service connected, **submitting opens the visitor's email app** with the name, subject and message pre-filled, addressed to `data-email`. The site doesn't send or store anything itself, and the note under the button says so.
 
-To receive messages directly, connect a form service. A static site can't send email by itself.
-
+<!-- To receive messages directly, connect a form service. A static site can't send email by itself. -->
+<!-- 
 **Option A: Formspree** (free tier: 50 submissions per month)
 
 1. Create a form at [formspree.io](https://formspree.io) and copy its endpoint, e.g. `https://formspree.io/f/abcdwxyz`.
@@ -90,7 +90,7 @@ The same `data-endpoint` mechanism works for any service that accepts a `multipa
 
 **Option C: Cloudflare Pages Function**
 
-Add `functions/api/contact.js` and send the email through a provider API such as Resend or Mailgun, using an API key stored as an environment variable. Then set `data-endpoint="/api/contact"`. This option involves the most work.
+Add `functions/api/contact.js` and send the email through a provider API such as Resend or Mailgun, using an API key stored as an environment variable. Then set `data-endpoint="/api/contact"`. This option involves the most work. -->
 
 ## 6. Performance and accessibility notes
 
